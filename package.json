@@ -1,10 +1,14 @@
 {
   "name": "el-sakr-whatsapp-bot",
   "version": "1.0.0",
-  "description": "AI WhatsApp group assistant",
+  "description": "EL SAKR AI Assistant",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
